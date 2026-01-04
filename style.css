@@ -1,0 +1,888 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+header {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    background-color: #FFFFFF;
+    gap: 50px;
+    position: fixed;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    z-index: 1000;
+}
+
+header .logacademy {
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+header .logacademy p {
+    color: #FF7A00;
+    font-size: 20px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+header .home {
+    margin-top: 20px;
+    display: flex;
+    gap: 24px;
+}
+
+header .home p {
+    font-size: 13.6px;
+    font-weight: 600;
+    color: #333333;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+header .home p:hover {
+    color: #FF7A00;
+}
+
+header .apply button {
+    color: #FFFFFF;
+    background-color: #FF7A00;
+    border: none;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: 700;
+    padding: 12px 19px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 8px;
+}
+
+header .apply button:hover {
+    background-color: #E66E00;
+}
+
+main .step {
+    width: 100%;
+    height: 90vh;
+    background-image: url(./Screenshot\ 2025-11-15\ 193648.png);
+    background-size: cover;
+    background-position: no-repeat;
+    margin-bottom: 100px;
+}
+
+main .step .content {
+    max-width: 800px;
+    display: flex;
+    padding-top: 200px;
+    margin: 0 auto;
+    flex-direction: column;
+}
+
+main .step .content h1 {
+    color: #FFFFFF;
+    font-size: 40px;
+    font-weight: 700;
+    text-align: center;
+}
+
+main .step .content p {
+    color: #FFFFFF;
+    font-size: 18px;
+    font-weight: 500;
+    text-align: center;
+    margin-top: 20px;
+}
+
+main .step .content button {
+    color: #FFFFFF;
+    background-color: #FFA726;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 700;
+    padding: 14px 19px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin: 30px auto 0 auto;
+}
+
+main .step .content button:hover {
+    background-color: #FF7A00;
+    border-radius: 50px;
+}
+
+main .step .location {
+    position: fixed;
+    width: 40px;
+    height: 40px;
+    background-color: #FF7A00;
+    border-radius: 50%;
+    bottom: 20px;
+    right: 20px;
+    cursor: pointer;
+}
+
+main .step .location:hover {
+    background-color: #E66E00;
+}
+
+main .why {
+    width: 100%;
+    background-color: #FFFFFF;
+    margin-top: 50px;
+}
+
+main .why .title {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+main .why .title h2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #333333;
+    text-align: center;
+}
+
+main .why .title p {
+    font-size: 16px;
+    font-weight: 500;
+    color: #6A7A90;
+    text-align: center;
+    margin-top: 15px;
+}
+
+main .why .cards {
+    display: flex;
+    justify-content: center;
+    margin: 60px auto 80px auto;
+    gap: 40px;
+}
+
+main .why .cards .card {
+    width: 270px;
+    background-color: #FFFFFF;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: 0.2s;
+    text-align: center;
+}
+
+main .why .cards .card:hover {
+    transform: translateY(-8px);
+}
+
+main .why .cards .card h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #333333;
+    margin-bottom: 15px;
+}
+
+main .why .cards .card p {
+    font-size: 14px;
+    font-weight: 500;
+    color: #6A7A90;
+    line-height: 1.6;
+}
+
+main .results {
+    width: 100%;
+    height: 400px;
+    background-color: #fdfaf6;
+    margin-top: 50px;
+}
+
+main .results h2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #333333;
+    text-align: center;
+    padding-top: 90px;
+}
+
+main .results .boxes {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 40px;
+}
+
+main .results .boxes .box1 {
+    width: 130px;
+    height: 155px;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+main .results .boxes .box1 h3 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #FF7A00;
+    text-align: center;
+    padding-top: 50px;
+}
+
+main .results .boxes .box1 p {
+    font-size: 14px;
+    font-weight: 500;
+    color: #6A7A90;
+    text-align: center;
+    margin-top: 10px;
+}
+
+main .results .boxes .box2 {
+    width: 150px;
+    height: 155px;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+main .results .boxes .box2 h3 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #FF7A00;
+    text-align: center;
+    padding-top: 50px;
+}
+
+main .results .boxes .box2 p {
+    font-size: 14px;
+    font-weight: 500;
+    color: #6A7A90;
+    text-align: center;
+    margin-top: 10px;
+}
+
+main .results .boxes .box3 {
+    width: 200px;
+    height: 155px;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+main .results .boxes .box3 h3 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #FF7A00;
+    text-align: center;
+    padding-top: 50px;
+}
+
+main .results .boxes .box3 p {
+    font-size: 14px;
+    font-weight: 500;
+    color: #6A7A90;
+    text-align: center;
+    margin-top: 10px;
+}
+
+main .results .boxes .box4 {
+    width: 115px;
+    height: 155px;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+main .results .boxes .box4 h3 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #FF7A00;
+    text-align: center;
+    padding-top: 50px;
+}
+
+main .results .boxes .box4 p {
+    font-size: 14px;
+    font-weight: 500;
+    color: #6A7A90;
+    text-align: center;
+    margin-top: 10px;
+}
+
+main .our {
+    width: 100%;
+    background-color: #FFFFFF;
+}
+
+main .our .title {
+    max-width: 700px;
+    margin: 80px auto;
+}
+
+main .our .title h2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #333333;
+    text-align: center;
+}
+
+main .our .title p {
+    font-size: 16px;
+    font-weight: 500;
+    color: #6A7A90;
+    text-align: center;
+    margin-top: 15px;
+}
+
+main .our .courses {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    flex-wrap: wrap;
+    margin-left: 150px;
+}  
+
+main .our .courses .lessons {
+    width: 269px;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    transition: 0.3s;
+    padding: 32px 24px;
+    margin: 20px;
+}
+
+main .our .courses .lessons:hover {
+    transform: translateY(-5px);
+}
+
+main .our .courses .lessons h3 {
+    color: #333333;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+main .our .courses .lessons ul li {
+    color: #6A7A90;
+    font-size: 15.2px;
+    font-weight: 500;
+    margin-bottom: 4.8px;
+}
+
+main .our .courses .lessons ul li::marker {
+    color: #FF7A00;
+}
+
+main .meet {
+    width: 100%;
+    height: 650px;
+    background-color: #fdfaf6;
+    margin-top: 50px;
+    padding: 80px 0px;
+}
+
+main .meet .title h2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #333333;
+    text-align: center;
+}
+
+main .meet .title p {
+    font-size: 16px;
+    font-weight: 500;
+    color: #6A7A90;
+    text-align: center;
+    margin-top: 15px;
+}
+
+main .meet .instructors {
+    display: flex;
+    justify-content: left;
+    margin: 0 auto;
+    gap: 35px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+    max-width: 1300px;
+}
+
+main .meet .instructors .instructor {
+    width: 220px;
+    height: 215px;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    transition: 0.2s;
+    padding: 32px 24px;
+}
+
+main .meet .instructors .instructor:hover {
+    transform: translateY(-8px);
+}
+
+main .meet .instructors .instructor h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #333333; 
+    text-align: center;
+    padding-top: 15px;
+}
+
+main .meet .instructors .instructor p {
+    color: #6A7A90;
+    font-size: 14px;
+    font-weight: 500;
+    margin-top: 15px;
+    text-align: center;
+    line-height: 22px;
+}
+
+main .meet .instructors .instructor span {
+    color: #8A97AD;
+    font-weight: 400;
+    font-size: 13px;
+    font-weight: 500;
+    display: block;
+    margin-top: 8px;
+    text-align: center;
+}
+
+main .meet .instructors #sevda {
+    width: 220px;
+    height: 190px;
+    padding: 32px 20px;
+
+}
+
+main .article {
+    width: 100%;
+    background-color: #FFFFFF;
+    padding-top: 80px;
+    padding-bottom: 64px;
+}
+
+main .article .title {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+main .article .title h2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #333333;
+    text-align: center;
+}
+
+main .article .title p {
+    font-size: 16px;
+    font-weight: 500;
+    color: #6A7A90;
+    text-align: center;
+    margin-top: 15px;
+}
+
+main .article .xss {
+    width: 1140px;
+    height: 220px;
+    background-color: #FFFFFF;
+    margin: 0 auto;
+    padding: 32px 24px;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    transition: 0.3s;
+    margin-top: 30px;
+}
+
+main .article .xss:hover {
+    transform: translateY(-5px);
+}
+
+main .article .xss h3 {
+    color: #333333;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+main .article .xss p {
+    color: #6A7A90;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+main .article .xss #red {
+    color: #55667A;
+    font-size: 15px;
+}
+
+main .article .xss button {
+    color: #FFFFFF;
+    background-color: #FFA726;
+    border: none;
+    border-radius: 60px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 16px;
+    width: 100%;
+    padding-bottom: 12px;
+    padding-top: 12px;
+}
+
+main .article .xss button:hover {
+    background-color: #FF7A00;
+}
+
+main .students {
+    width: 100%;
+    background-color: #FFFFFF;
+    padding-top: 80px;
+    padding-bottom: 64px;
+}
+
+main .students .title {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+main .students .title h2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #333333;
+    text-align: center;
+}
+
+main .students .title p {
+    font-size: 16px;
+    font-weight: 500;
+    color: #6A7A90;
+    text-align: center;
+    margin-top: 15px;
+}
+
+main .students .words {
+    position: relative;
+    min-height: 220px;
+    max-width: 800px;
+    height: 190px;
+    margin: 0 auto;
+    margin-top: 30px;
+    padding: 24px;
+}
+
+main .students .words > div {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+
+main .students .words .zeynab {
+    background-color: #FFFFFF;
+    margin-top: 30px;
+}
+
+main .students .words .zeynab p {
+    color: #6A7A90;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.6;
+    text-align: center;
+    font-style: italic;
+}
+
+main .students .words .zeynab h3 {
+    color: #333333;
+    font-size: 18px;
+    font-weight: 700;
+    text-align: center;
+    margin-top: 20px;
+}
+
+main .students .words .zeynab span {
+    color: #8A97AD;
+    font-size: 14px;
+    font-weight: 500;
+    display: block;
+    text-align: center;
+    margin-top: 8px;
+}
+
+main .students .words .farid {
+    background-color: #FFFFFF;
+    margin-top: 30px;
+    display: none;
+}
+
+main .students .words .farid p {
+    color: #6A7A90;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.6;
+    text-align: center;
+    font-style: italic;
+}
+
+main .students .words .farid h3 {
+    color: #333333;
+    font-size: 18px;
+    font-weight: 700;
+    text-align: center;
+    margin-top: 20px;
+}
+
+main .students .words .farid span {
+    color: #8A97AD;
+    font-size: 14px;
+    font-weight: 500;
+    display: block;
+    text-align: center;
+    margin-top: 8px;
+}
+
+main .students .words .nihad {
+    background-color: #FFFFFF;
+    display: none;
+}
+
+main .students .words .nihad p {
+    max-width: 740px    ;
+    padding-top: 30px;
+    color: #6A7A90;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.6;
+    text-align: center;
+    font-style: italic;
+}
+
+main .students .words .nihad h3 {
+    color: #333333;
+    font-size: 18px;
+    font-weight: 700;
+    text-align: center;
+    margin-top: 20px;
+}
+
+main .students .words .nihad span {
+    color: #8A97AD;
+    font-size: 14px;
+    font-weight: 500;
+    display: block;
+    text-align: center;
+    margin-top: 8px;
+}
+
+main .students .buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+main .students .buttons button {
+    width: 35px;
+    height: 35px;
+    background-color: #FF7A00;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+main .students .buttons button:hover {
+    background-color: #E66E00;
+}
+
+main .touch {
+    width: 100%;
+    padding-top: 80px;
+    padding-bottom: 64px;
+    background-color: #FDFAF6;
+}
+
+main .touch .title {
+    max-width: 700px;
+    margin: 0 auto;
+    margin-bottom: 48px;
+    padding-top: 50px;
+}
+
+main .touch .title h2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #333333;
+    text-align: center;
+}
+
+main .touch .title p {
+    font-size: 16px;
+    font-weight: 500;
+    color: #6A7A90;
+    text-align: center;
+    margin-top: 15px;
+}
+
+main .touch .container {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+}
+
+main .touch .container .contact, .now {
+    width: 555px;
+    height: 420px;
+}
+
+main .touch .container .contact h3 {
+    font-size: 20px;
+    margin-bottom: 18px;
+    font-weight: 700;
+    color: #FF7A00;
+}
+
+main .touch .container .contact p {
+    font-size: 15.2px;
+    font-weight: 500;
+    color: #6A7A90;
+    margin-bottom: 16px;
+}
+
+main .touch .container .now h3 {
+    font-size: 20px;
+    margin-bottom: 18px;
+    font-weight: 700;
+    color: #FF7A00;
+}
+
+main .touch .container .now .name {
+    width: 550px;
+    height: 50px;
+    border: 1px solid #dcdfe8;
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin-bottom: 14px;
+}
+
+main .touch .container .now .name::placeholder {
+    color: #888888;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+main .touch .container .now .name:focus {
+    outline: none;
+    border: 1px solid #FF7A00;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+main .touch .container .now .email {
+    width: 550px;
+    height: 50px;
+    border: 1px solid #dcdfe8;
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin-bottom: 14px;
+}
+
+main .touch .container .now .email::placeholder {
+    color: #888888;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+main .touch .container .now .email:focus {
+    outline: none;
+    border: 1px solid #FF7A00;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+main .touch .container .now .course-select {
+    width: 550px;
+    height: 50px;
+    border: 1px solid #dcdfe8;
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin-bottom: 14px;
+    color: #333333;
+    font-size: 15px;
+    font-weight: 450;
+}
+
+main .touch .container .now .course-select:focus {
+    outline: none;
+    border: 2px solid #FF7A00;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+main .touch .container .now textarea {
+    width: 550px;
+    height: 125px;
+    border: 1px solid #dcdfe8;
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin-bottom: 14px;
+    resize: both;
+}
+
+main .touch .container .now textarea::placeholder {
+    color: #888888;
+    font-size: 15px;
+    font-weight: 450;
+}
+
+main .touch .container .now textarea:focus {
+    outline: none;
+    border: 2px solid #FF7A00;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+main .touch .container .now .submit{
+    width: 550px;
+    height: 40px;
+    background-color: #FF7A00;
+    border-radius: 50px;
+    border: 2px solid #0a192f;
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+main .touch .container .now .submit:hover {
+    background-color: #E66E00;
+}
+
+footer {
+    width: 100%;
+    height: 210px;
+    background-color: #0a192f;
+    padding: 32px 0px;
+}
+
+footer span {
+    color: #FF7A00;
+    font-size: 19.2px;
+    font-weight: 700;
+    display: block;
+    text-align: center;
+}
+
+footer .paragraph {
+    color: #A8B7C8;
+    font-size: 14px;
+    font-weight: 500;
+    text-align: center;
+    margin-top: 70px;
+}
+
+footer  p {
+    color: #A8B7C8;
+    font-size: 14px;
+    font-weight: 500;
+    text-align: center;
+    margin-top: 5px;
+}
